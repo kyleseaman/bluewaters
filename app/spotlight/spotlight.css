@@ -1,0 +1,128 @@
+@font-face {
+  font-family: "Spotlight Geist";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/Geist-Variable.woff2") format("woff2");
+}
+
+.spotlight {
+  --outer: #f6f9fc;
+  --paper: #fff;
+  --body: #112d50;
+  --subtle: #475d73;
+  --line: #dee8f2;
+  --sea: #1262b1;
+  --link: #105ba3;
+  --selection: #cce6ff;
+  --ink: #235991;
+  --sun: #ffe3a1;
+  --wash: #edf6ff;
+  color: var(--body);
+  background: var(--outer);
+  font-family: "Spotlight Geist", ui-sans-serif, system-ui, sans-serif;
+  line-height: 1.7;
+}
+
+.spotlight[data-night="true"] {
+  color-scheme: dark;
+  --outer: #081525;
+  --paper: #10243c;
+  --body: #f4f8ff;
+  --subtle: #bfd1e6;
+  --line: #294563;
+  --link: #88c8ff;
+  --selection: #245689;
+  --ink: #9dcfff;
+  --sun: #8e5f34;
+  --wash: #163455;
+}
+
+.spotlight ::selection {
+  color: var(--body);
+  background-color: var(--selection);
+}
+.spotlight :is(button, summary) {
+  cursor: pointer;
+}
+.spotlight :focus-visible {
+  outline: 3px solid #4287cf;
+  outline-offset: 3px;
+}
+.spotlight :is(section, aside, footer)[id] {
+  scroll-margin-top: 7rem;
+}
+.spotlight :is(h1, h2, h3, h1 + p) {
+  text-wrap: balance;
+}
+.spotlight h2 {
+  font-size: clamp(1.8rem, 3vw, 2.15rem);
+  letter-spacing: -0.04em;
+  font-weight: 670;
+  line-height: 1.2;
+}
+.spotlight p {
+  color: var(--subtle);
+}
+.spotlight dialog p {
+  color: inherit;
+}
+.spotlight .spot-pill {
+  border-radius: 9999px;
+  background: var(--paper);
+  box-shadow:
+    0 0 0 1px var(--line),
+    0 4px 12px -3px #152b3910,
+    0 2px 4px -2px #152b390b;
+}
+.spotlight .spot-action {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.55rem;
+  color: white;
+  background: var(--sea);
+  padding: 0.78rem 1.2rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  transition: background-color 0.2s;
+}
+.spotlight .spot-action:hover {
+  background: #094985;
+}
+.spotlight .spot-control {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #ffffff18;
+}
+.spotlight .spot-control:hover {
+  background: #ffffff30;
+}
+.spotlight summary {
+  list-style: none;
+}
+.spotlight summary::-webkit-details-marker {
+  display: none;
+}
+html:has(.spotlight dialog[open]) {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.spotlight) {
+    scroll-behavior: auto;
+  }
+  .spotlight * {
+    transition: none;
+  }
+}
+@media (max-width: 380px) {
+  .spotlight .spot-action {
+    font-size: 0.875rem;
+    padding-inline: 0.75rem;
+  }
+}

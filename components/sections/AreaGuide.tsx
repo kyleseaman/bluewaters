@@ -1,3 +1,4 @@
+import { CottageMap } from "@/components/ui/CottageMap";
 import { areaGuide } from "@/content/area-guide";
 import { fullAddress } from "@/content/site";
 import { Button } from "@/components/ui/button";
@@ -11,16 +12,7 @@ export function AreaGuide() {
         </h2>
         <p className="max-w-[65ch] text-lg text-muted-foreground">{fullAddress}</p>
         <div className="mt-6 overflow-hidden rounded-xl border border-border">
-          <iframe
-            title="Blue Waters Cottages location"
-            src={`https://maps.google.com/maps?q=${encodeURIComponent(fullAddress)}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
-            width="100%"
-            height="400"
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
+          <CottageMap />
         </div>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           {areaGuide.map((item) => (

@@ -12,7 +12,11 @@ export const faqs = [
     answer: "Yes, each cottage includes a fully equipped kitchen for self-catering stays.",
   },
   {
+    question: "Is smoking allowed?",
+    answer: "All accommodations are non-smoking.",
+  },
+  {
     question: "How do I check availability?",
-    answer: "Call, email, or send the inquiry form and we’ll respond with options as quickly as possible.",
+    answer: "Email us your arrival and departure dates and the number of guests. We’ll reply with the available options.",
   },
 ];

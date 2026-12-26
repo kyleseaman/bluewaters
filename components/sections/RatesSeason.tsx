@@ -20,7 +20,10 @@ export function RatesSeason() {
             {rates.lines.map((line) => (
               <tr key={line.label}>
                 <td className="border border-border p-2.5">{line.label}</td>
-                <td className="border border-border p-2.5">{line.amount}</td>
+                <td className="border border-border p-2.5">
+                  {line.nightly && <>{line.nightly}/night or </>}
+                  {line.weekly}/week
+                </td>
                 <td className="border border-border p-2.5">{line.notes}</td>
               </tr>
             ))}
