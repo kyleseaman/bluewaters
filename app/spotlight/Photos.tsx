@@ -17,7 +17,7 @@ const photos = [
   ...cottageImages.slice(2),
   poolImages[1],
   poolImages[2],
-  { ...poolImages[4], alt: "Laundry facilities by the pool" },
+  poolImages[4],
 ];
 const strip = [3, 4, 0, 1, 2];
 const rotations = ["rotate-2", "-rotate-2", "rotate-2", "-rotate-2", "rotate-2"];

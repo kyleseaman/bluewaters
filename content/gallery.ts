@@ -13,7 +13,7 @@ export const cottageImages = [
 export const poolImages = [
   { src: "/photos/pool/p1.webp", alt: "Sunny patio area with umbrella, wicker seating, and flowers", width: 900, height: 1200 },
   { src: "/photos/pool/p2.webp", alt: "Heated in-ground pool on a sunny day", width: 900, height: 1200 },
-  { src: "/photos/pool/p3.webp", alt: "Hot tub and pool area with wood deck and patio furniture", width: 900, height: 1200 },
+  { src: "/photos/pool/p3.webp", alt: "Hot tub and pool area", width: 900, height: 1200 },
   { src: "/photos/pool/p4.webp", alt: "Wide view of the pool surrounded by trees and deck chairs", width: 900, height: 1200 },
-  { src: "/photos/pool/p5.webp", alt: "Pool house restroom with white siding and covered entrance", width: 1206, height: 2113 },
+  { src: "/photos/pool/p5.webp", alt: "Washroom and laundry facilities by the pool", width: 1206, height: 2113 },
 ];
